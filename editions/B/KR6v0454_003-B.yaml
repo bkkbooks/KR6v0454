@@ -8,58 +8,58 @@ body:
   hash: sha256:9cb3eb07828495bb94bae7cb13c58d31200aca34cd2379e0b25f5bf23a2293c7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 吳都法乘卷第三, id: KR6v0454_B_003-juan-start, juan_n: '003', jhead: 吳都法乘卷第三}
-  - {type: 其他, offset: 6, content: 半滿篇, id: KR6v0454_B_003-mulu-1, level: '1'}
-  - {type: 其他, offset: 62, content: 神宗顯皇帝頒賜開元寺大藏經勑, id: KR6v0454_B_003-mulu-2, level: '2'}
-  - {type: 其他, offset: 233, content: 蘇州重玄寺法華院石壁經碑文, id: KR6v0454_B_003-mulu-3, level: '2'}
-  - {type: 其他, offset: 781, content: 瑞光寺藏經院記, id: KR6v0454_B_003-mulu-4, level: '2'}
-  - {type: 其他, offset: 1414, content: 蘇州南禪院千佛堂轉輪經藏石記, id: KR6v0454_B_003-mulu-5, level: '2'}
-  - {type: 其他, offset: 2063, content: 雙塔寺印造藏經記, id: KR6v0454_B_003-mulu-6, level: '2'}
-  - {type: 其他, offset: 2903, content: 兩遇吳城靈隱寺觀貝葉經, id: KR6v0454_B_003-mulu-7, level: '2'}
-  - {type: 其他, offset: 2945, content: 靈隱寺看貝葉經, id: KR6v0454_B_003-mulu-8, level: '2'}
-  - {type: 其他, offset: 2975, content: 靈隱寺觀貝葉經, id: KR6v0454_B_003-mulu-9, level: '2'}
-  - {type: 其他, offset: 3170, content: 神宗顯皇帝頒賜虎丘寺大藏經勅, id: KR6v0454_B_003-mulu-10, level: '2'}
-  - {type: 其他, offset: 3355, content: 勅賜藏經閣記, id: KR6v0454_B_003-mulu-11, level: '2'}
-  - {type: 其他, offset: 3789, content: 藏記, id: KR6v0454_B_003-mulu-12, level: '2'}
-  - {type: 其他, offset: 4339, content: 石室經字, id: KR6v0454_B_003-mulu-13, level: '2'}
-  - {type: 其他, offset: 4473, content: 血書華嚴經賛, id: KR6v0454_B_003-mulu-14, level: '2'}
-  - {type: 其他, offset: 6112, content: 血書華嚴經讚, id: KR6v0454_B_003-mulu-15, level: '2'}
-  - {type: 其他, offset: 6375, content: 楞伽山寺大藏閣緣起, id: KR6v0454_B_003-mulu-16, level: '2'}
-  - {type: 其他, offset: 6712, content: 俞塢興福寺建藏經閣記, id: KR6v0454_B_003-mulu-17, level: '2'}
-  - {type: 其他, offset: 7361, content: 轉輪藏記, id: KR6v0454_B_003-mulu-18, level: '2'}
-  - {type: 其他, offset: 8045, content: 血書法華經報母, id: KR6v0454_B_003-mulu-19, level: '2'}
-  - {type: 其他, offset: 8083, content: 血書華嚴經, id: KR6v0454_B_003-mulu-20, level: '2'}
-  - {type: 其他, offset: 8146, content: 繡字金剛般若經, id: KR6v0454_B_003-mulu-21, level: '2'}
-  - {type: 其他, offset: 8211, content: 血書法華經, id: KR6v0454_B_003-mulu-22, level: '2'}
-  - {type: 其他, offset: 8362, content: 題血書法華經, id: KR6v0454_B_003-mulu-23, level: '2'}
-  - {type: 其他, offset: 8533, content: 血書華嚴經, id: KR6v0454_B_003-mulu-24, level: '2'}
-  - {type: 其他, offset: 8724, content: 題血書楞嚴經後胡本澄請, id: KR6v0454_B_003-mulu-25, level: '2'}
-  - {type: 其他, offset: 8859, content: 束本日墨書金剛經後, id: KR6v0454_B_003-mulu-26, level: '2'}
-  - {type: 其他, offset: 8985, content: 䟦𤋜公墨書華嚴楞嚴, id: KR6v0454_B_003-mulu-27, level: '2'}
-  - {type: 其他, offset: 9356, content: 書經𤼵願文, id: KR6v0454_B_003-mulu-28, level: '2'}
-  - {type: 其他, offset: 9788, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-29, level: '2'}
-  - {type: 其他, offset: 9885, content: 月印上人血書五大部經䟦, id: KR6v0454_B_003-mulu-30, level: '2'}
-  - {type: 其他, offset: 10177, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-31, level: '2'}
-  - {type: 其他, offset: 10404, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-32, level: '2'}
-  - {type: 其他, offset: 10514, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-33, level: '2'}
-  - {type: 其他, offset: 10618, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-34, level: '2'}
-  - {type: 其他, offset: 10714, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-35, level: '2'}
-  - {type: 其他, offset: 10866, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-36, level: '2'}
-  - {type: 其他, offset: 11017, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-37, level: '2'}
-  - {type: 其他, offset: 11123, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-38, level: '2'}
-  - {type: 其他, offset: 11245, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-39, level: '2'}
-  - {type: 其他, offset: 11291, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-40, level: '2'}
-  - {type: 其他, offset: 11453, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-41, level: '2'}
-  - {type: 其他, offset: 11584, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-42, level: '2'}
-  - {type: 其他, offset: 11626, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-43, level: '2'}
-  - {type: 其他, offset: 11657, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-44, level: '2'}
-  - {type: 其他, offset: 11733, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-45, level: '2'}
-  - {type: 其他, offset: 11833, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-46, level: '2'}
-  - {type: 其他, offset: 11926, content: 奉釋典諸部經於小祇園藏經閣中有述, id: KR6v0454_B_003-mulu-47, level: '2'}
-  - {type: 其他, offset: 12175, content: 墨書法華經, id: KR6v0454_B_003-mulu-48, level: '2'}
-  - {type: 其他, offset: 12239, content: 寫塔童子, id: KR6v0454_B_003-mulu-49, level: '2'}
-  - {type: 其他, offset: 12385, content: 敬法篇之感應緣, id: KR6v0454_B_003-mulu-50, level: '2'}
-  - {type: 其他, offset: 12487, content: 題金剛經塔, id: KR6v0454_B_003-mulu-51, level: '2'}
-  - {type: 其他, offset: 12752, content: 跋趙凢夫篆書金剛經後, id: KR6v0454_B_003-mulu-52, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6, content: 半滿篇, id: KR6v0454_B_003-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 62, content: 神宗顯皇帝頒賜開元寺大藏經勑, id: KR6v0454_B_003-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 233, content: 蘇州重玄寺法華院石壁經碑文, id: KR6v0454_B_003-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 781, content: 瑞光寺藏經院記, id: KR6v0454_B_003-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1414, content: 蘇州南禪院千佛堂轉輪經藏石記, id: KR6v0454_B_003-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2063, content: 雙塔寺印造藏經記, id: KR6v0454_B_003-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2903, content: 兩遇吳城靈隱寺觀貝葉經, id: KR6v0454_B_003-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2945, content: 靈隱寺看貝葉經, id: KR6v0454_B_003-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2975, content: 靈隱寺觀貝葉經, id: KR6v0454_B_003-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3170, content: 神宗顯皇帝頒賜虎丘寺大藏經勅, id: KR6v0454_B_003-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3355, content: 勅賜藏經閣記, id: KR6v0454_B_003-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3789, content: 藏記, id: KR6v0454_B_003-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4339, content: 石室經字, id: KR6v0454_B_003-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4473, content: 血書華嚴經賛, id: KR6v0454_B_003-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6112, content: 血書華嚴經讚, id: KR6v0454_B_003-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6375, content: 楞伽山寺大藏閣緣起, id: KR6v0454_B_003-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6712, content: 俞塢興福寺建藏經閣記, id: KR6v0454_B_003-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7361, content: 轉輪藏記, id: KR6v0454_B_003-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8045, content: 血書法華經報母, id: KR6v0454_B_003-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8083, content: 血書華嚴經, id: KR6v0454_B_003-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8146, content: 繡字金剛般若經, id: KR6v0454_B_003-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8211, content: 血書法華經, id: KR6v0454_B_003-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8362, content: 題血書法華經, id: KR6v0454_B_003-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8533, content: 血書華嚴經, id: KR6v0454_B_003-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8724, content: 題血書楞嚴經後胡本澄請, id: KR6v0454_B_003-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8859, content: 束本日墨書金剛經後, id: KR6v0454_B_003-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8985, content: 䟦𤋜公墨書華嚴楞嚴, id: KR6v0454_B_003-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9356, content: 書經𤼵願文, id: KR6v0454_B_003-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9788, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9885, content: 月印上人血書五大部經䟦, id: KR6v0454_B_003-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10177, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10404, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10514, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10618, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10714, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10866, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11017, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11123, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11245, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11291, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11453, content: 䟦慧慶中公血書法華經, id: KR6v0454_B_003-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11584, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11626, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11657, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11733, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11833, content: 題月印上人血書五大部經, id: KR6v0454_B_003-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11926, content: 奉釋典諸部經於小祇園藏經閣中有述, id: KR6v0454_B_003-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12175, content: 墨書法華經, id: KR6v0454_B_003-mulu-48, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12239, content: 寫塔童子, id: KR6v0454_B_003-mulu-49, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12385, content: 敬法篇之感應緣, id: KR6v0454_B_003-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12487, content: 題金剛經塔, id: KR6v0454_B_003-mulu-51, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12752, content: 跋趙凢夫篆書金剛經後, id: KR6v0454_B_003-mulu-52, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12834, content: 吳都法乘卷第三終, id: KR6v0454_B_003-juan-end, juan_n: '003', jhead: 吳都法乘卷第三終}
 metadata:
   title: 吳都法乘
@@ -69,4 +69,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B34/B34n0193.xml
     old_id: B34n0193
-hash: sha256:d110f6e8db8d5f841c8fce682488c28e9bdec5e0f8eecfc73b118c30b55284c2
+hash: sha256:60bdc913e9c5d63f526ada648c93f5ff48cf07fc0e78c4b2a1d6da8e2bb948ed

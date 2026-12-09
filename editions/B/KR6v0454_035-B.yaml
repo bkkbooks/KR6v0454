@@ -8,114 +8,114 @@ body:
   hash: sha256:1a12a9ecfd6c170b11b0133bec8eb5d2c4c936daeb7d24de123a1e7025dd745a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 吳都法乘卷第二十二下之下, id: KR6v0454_B_22e-juan-start, juan_n: 22e, jhead: 吳都法乘卷第二十二下之下}
-  - {type: 其他, offset: 6, content: 憩寂篇五, id: KR6v0454_B_22e-mulu-1, level: '1'}
-  - {type: 其他, offset: 6, content: 中峯, id: KR6v0454_B_22e-mulu-2, level: '2'}
-  - {type: 其他, offset: 50, content: 中峯, id: KR6v0454_B_22e-mulu-3, level: '2'}
-  - {type: 其他, offset: 135, content: 月夜叩中峯禪室, id: KR6v0454_B_22e-mulu-4, level: '2'}
-  - {type: 其他, offset: 173, content: 中峯石󸓆, id: KR6v0454_B_22e-mulu-5, level: '2'}
-  - {type: 其他, offset: 195, content: 訪了上人於中峯蘭若, id: KR6v0454_B_22e-mulu-6, level: '2'}
-  - {type: 其他, offset: 244, content: 中峯寺, id: KR6v0454_B_22e-mulu-7, level: '2'}
-  - {type: 其他, offset: 290, content: 留題拂水厓真公房, id: KR6v0454_B_22e-mulu-8, level: '2'}
-  - {type: 其他, offset: 459, content: 晦日陪皇甫司勳遊拂水禪院, id: KR6v0454_B_22e-mulu-9, level: '2'}
-  - {type: 其他, offset: 514, content: 陪邑尹沈侯遊拂水禪菴紀興, id: KR6v0454_B_22e-mulu-10, level: '2'}
-  - {type: 其他, offset: 585, content: 頂山上方, id: KR6v0454_B_22e-mulu-11, level: '2'}
-  - {type: 其他, offset: 654, content: 送安公歸頂山瑞石菴, id: KR6v0454_B_22e-mulu-12, level: '2'}
-  - {type: 其他, offset: 705, content: 經頂山廢寺, id: KR6v0454_B_22e-mulu-13, level: '2'}
-  - {type: 其他, offset: 732, content: 中夏獨遊頂山上方, id: KR6v0454_B_22e-mulu-14, level: '2'}
-  - {type: 其他, offset: 783, content: 頂山上方, id: KR6v0454_B_22e-mulu-15, level: '2'}
-  - {type: 其他, offset: 829, content: 宿白雀寺, id: KR6v0454_B_22e-mulu-16, level: '2'}
-  - {type: 其他, offset: 893, content: 雨夜日宣正上人集寺居, id: KR6v0454_B_22e-mulu-17, level: '2'}
-  - {type: 其他, offset: 943, content: 碧峯禪師葺雅宜行窩作, id: KR6v0454_B_22e-mulu-18, level: '2'}
-  - {type: 其他, offset: 993, content: 養疴白雀寺, id: KR6v0454_B_22e-mulu-19, level: '2'}
-  - {type: 其他, offset: 1038, content: 與沈石田遊西巖禪寺, id: KR6v0454_B_22e-mulu-20, level: '2'}
-  - {type: 其他, offset: 1105, content: 福山大慈寺訪僧不遇, id: KR6v0454_B_22e-mulu-21, level: '2'}
-  - {type: 其他, offset: 1173, content: 大慈寺, id: KR6v0454_B_22e-mulu-22, level: '2'}
-  - {type: 其他, offset: 1235, content: 大慈寺, id: KR6v0454_B_22e-mulu-23, level: '2'}
-  - {type: 其他, offset: 1293, content: 同子明遊福山大慈寺, id: KR6v0454_B_22e-mulu-24, level: '2'}
-  - {type: 其他, offset: 1361, content: 遊鷙山寺用壁間韻, id: KR6v0454_B_22e-mulu-25, level: '2'}
-  - {type: 其他, offset: 1427, content: 鷲山寺訪僧, id: KR6v0454_B_22e-mulu-26, level: '2'}
-  - {type: 其他, offset: 1491, content: 遊智林寺, id: KR6v0454_B_22e-mulu-27, level: '2'}
-  - {type: 其他, offset: 1552, content: 勝法寺, id: KR6v0454_B_22e-mulu-28, level: '2'}
-  - {type: 其他, offset: 1583, content: 遊勝法寺兼簡深公, id: KR6v0454_B_22e-mulu-29, level: '2'}
-  - {type: 其他, offset: 1713, content: 勝法寺, id: KR6v0454_B_22e-mulu-30, level: '2'}
-  - {type: 其他, offset: 1775, content: 寶嚴寺, id: KR6v0454_B_22e-mulu-31, level: '2'}
-  - {type: 其他, offset: 1881, content: 無題, id: KR6v0454_B_22e-mulu-32, level: '2'}
-  - {type: 其他, offset: 1923, content: 無題, id: KR6v0454_B_22e-mulu-33, level: '2'}
-  - {type: 其他, offset: 1953, content: 寶巖灣昔從先君春谷翁同趙絃川採黃楝於此四十餘年矣茲同小川再過而其寺已為邑民所據覽今懷昔不覺有人琴之感遂紀諸短篇, id: KR6v0454_B_22e-mulu-34, level: '2'}
-  - {type: 其他, offset: 2050, content: 遊高道禪居, id: KR6v0454_B_22e-mulu-35, level: '2'}
-  - {type: 其他, offset: 2112, content: 明因茅堂, id: KR6v0454_B_22e-mulu-36, level: '2'}
-  - {type: 其他, offset: 2148, content: 家山春霽攜逸侶深入雲際諸剎尋討峯壑, id: KR6v0454_B_22e-mulu-37, level: '2'}
-  - {type: 其他, offset: 2208, content: 嘉定縣崑福講寺, id: KR6v0454_B_22e-mulu-38, level: '2'}
-  - {type: 其他, offset: 2278, content: 昆福寺, id: KR6v0454_B_22e-mulu-39, level: '2'}
-  - {type: 其他, offset: 2324, content: 西隱寺空翠亭, id: KR6v0454_B_22e-mulu-40, level: '2'}
-  - {type: 其他, offset: 2389, content: 壽樂亭, id: KR6v0454_B_22e-mulu-41, level: '2'}
-  - {type: 其他, offset: 2451, content: 直節軒, id: KR6v0454_B_22e-mulu-42, level: '2'}
-  - {type: 其他, offset: 2513, content: 嘉定西隱寺雙松, id: KR6v0454_B_22e-mulu-43, level: '2'}
-  - {type: 其他, offset: 2606, content: 登圓通寺閣, id: KR6v0454_B_22e-mulu-44, level: '2'}
-  - {type: 其他, offset: 2653, content: 護國寺, id: KR6v0454_B_22e-mulu-45, level: '2'}
-  - {type: 其他, offset: 2714, content: 南翔寺次韻, id: KR6v0454_B_22e-mulu-46, level: '2'}
-  - {type: 其他, offset: 2942, content: 南翔寺, id: KR6v0454_B_22e-mulu-47, level: '2'}
-  - {type: 其他, offset: 3102, content: 南翔寺, id: KR6v0454_B_22e-mulu-48, level: '2'}
-  - {type: 其他, offset: 3136, content: 南翔寺, id: KR6v0454_B_22e-mulu-49, level: '2'}
-  - {type: 其他, offset: 3198, content: 題南翔寺僧璝宗璞西房, id: KR6v0454_B_22e-mulu-50, level: '2'}
-  - {type: 其他, offset: 3250, content: 南翔寺, id: KR6v0454_B_22e-mulu-51, level: '2'}
-  - {type: 其他, offset: 3312, content: 槎浦南翔寺, id: KR6v0454_B_22e-mulu-52, level: '2'}
-  - {type: 其他, offset: 3359, content: 法界寺, id: KR6v0454_B_22e-mulu-53, level: '2'}
-  - {type: 其他, offset: 3421, content: 題報本寺, id: KR6v0454_B_22e-mulu-54, level: '2'}
-  - {type: 其他, offset: 3481, content: 淮雲寺, id: KR6v0454_B_22e-mulu-55, level: '2'}
-  - {type: 其他, offset: 3546, content: 淮雲精舍言懷, id: KR6v0454_B_22e-mulu-56, level: '2'}
-  - {type: 其他, offset: 3594, content: 淮雲雪霽, id: KR6v0454_B_22e-mulu-57, level: '2'}
-  - {type: 其他, offset: 3640, content: 淮雲毘盧閣, id: KR6v0454_B_22e-mulu-58, level: '2'}
-  - {type: 其他, offset: 3703, content: 初夏過淮雲寺, id: KR6v0454_B_22e-mulu-59, level: '2'}
-  - {type: 其他, offset: 3768, content: 淮雲雪霽, id: KR6v0454_B_22e-mulu-60, level: '2'}
-  - {type: 其他, offset: 3802, content: 七月望雨中同仲醇諸君子淮雲寺薦先次仲醇韻, id: KR6v0454_B_22e-mulu-61, level: '2'}
-  - {type: 其他, offset: 3983, content: 夏日侍家君看周市蓮花還宿古塘其明日齋於淮雲寺, id: KR6v0454_B_22e-mulu-62, level: '2'}
-  - {type: 其他, offset: 4045, content: 游西沙興教寺, id: KR6v0454_B_22e-mulu-63, level: '2'}
-  - {type: 其他, offset: 4110, content: 壽禪宮, id: KR6v0454_B_22e-mulu-64, level: '2'}
-  - {type: 其他, offset: 4171, content: 奉聖寺, id: KR6v0454_B_22e-mulu-65, level: '2'}
-  - {type: 其他, offset: 4287, content: 秋日潤兄自洞庭見訪分得橋字, id: KR6v0454_B_22e-mulu-66, level: '2'}
-  - {type: 其他, offset: 4343, content: 山居, id: KR6v0454_B_22e-mulu-67, level: '2'}
-  - {type: 其他, offset: 4465, content: 又山居五首, id: KR6v0454_B_22e-mulu-68, level: '2'}
-  - {type: 其他, offset: 4590, content: 又山居, id: KR6v0454_B_22e-mulu-69, level: '2'}
-  - {type: 其他, offset: 4760, content: 交蘆菴偈, id: KR6v0454_B_22e-mulu-70, level: '2'}
-  - {type: 其他, offset: 4804, content: 題王元美敬美小祇園藏經閣, id: KR6v0454_B_22e-mulu-71, level: '2'}
-  - {type: 其他, offset: 4875, content: 題小祇園藏經閣, id: KR6v0454_B_22e-mulu-72, level: '2'}
-  - {type: 其他, offset: 4941, content: 擬寒山詩, id: KR6v0454_B_22e-mulu-73, level: '2'}
-  - {type: 序, offset: 5232, content: 高峯大師語錄序, id: KR6v0454_B_22e-mulu-74, level: '2'}
-  - {type: 序, offset: 6515, content: 元高峯大師語錄序, id: KR6v0454_B_22e-mulu-75, level: '2'}
-  - {type: 序, offset: 6860, content: 福源石厓珙禪師語錄序, id: KR6v0454_B_22e-mulu-76, level: '2'}
-  - {type: 其他, offset: 7376, content: 師子林記跋, id: KR6v0454_B_22e-mulu-77, level: '2'}
-  - {type: 序, offset: 7488, content: 徑山悅堂禪師四會語序, id: KR6v0454_B_22e-mulu-78, level: '2'}
-  - {type: 序, offset: 8007, content: 徑山愚菴禪師四會語序, id: KR6v0454_B_22e-mulu-79, level: '2'}
-  - {type: 序, offset: 8692, content: 萬峯和尚語錄序, id: KR6v0454_B_22e-mulu-80, level: '2'}
-  - {type: 序, offset: 9651, content: 徑山南石和尚語錄序, id: KR6v0454_B_22e-mulu-81, level: '2'}
-  - {type: 序, offset: 10360, content: 淨土善人咏序, id: KR6v0454_B_22e-mulu-82, level: '2'}
-  - {type: 序, offset: 11126, content: 重刊淨土善人咏序, id: KR6v0454_B_22e-mulu-83, level: '2'}
-  - {type: 其他, offset: 12406, content: 跋日本僧汝霖文稿後, id: KR6v0454_B_22e-mulu-84, level: '2'}
-  - {type: 其他, offset: 12744, content: 書淨土會語後, id: KR6v0454_B_22e-mulu-85, level: '2'}
-  - {type: 序, offset: 13029, content: 紫柏老人集序, id: KR6v0454_B_22e-mulu-86, level: '2'}
-  - {type: 序, offset: 13849, content: 紫柏大師集序, id: KR6v0454_B_22e-mulu-87, level: '2'}
-  - {type: 序, offset: 14594, content: 圜中語錄序, id: KR6v0454_B_22e-mulu-88, level: '2'}
-  - {type: 其他, offset: 15655, content: 又, id: KR6v0454_B_22e-mulu-89, level: '2'}
-  - {type: 序, offset: 16584, content: 無幻禪師語錄序, id: KR6v0454_B_22e-mulu-90, level: '2'}
-  - {type: 序, offset: 16869, content: 車溪大師語錄序, id: KR6v0454_B_22e-mulu-91, level: '2'}
-  - {type: 序, offset: 17669, content: 三峯北禪語錄序, id: KR6v0454_B_22e-mulu-92, level: '2'}
-  - {type: 其他, offset: 19276, content: 聖恩問道錄自敘, id: KR6v0454_B_22e-mulu-93, level: '2'}
-  - {type: 其他, offset: 19668, content: 書周孝侯先生八識規矩頌首, id: KR6v0454_B_22e-mulu-94, level: '2'}
-  - {type: 序, offset: 20093, content: 聖恩語錄序, id: KR6v0454_B_22e-mulu-95, level: '2'}
-  - {type: 其他, offset: 20801, content: 付法法語, id: KR6v0454_B_22e-mulu-96, level: '2'}
-  - {type: 序, offset: 21015, content: 法因集序, id: KR6v0454_B_22e-mulu-97, level: '2'}
-  - {type: 序, offset: 21357, content: 頌古語錄序, id: KR6v0454_B_22e-mulu-98, level: '2'}
-  - {type: 序, offset: 22559, content: 三峯藏禪師松陵聖壽寺藏雲堂語錄後序, id: KR6v0454_B_22e-mulu-99, level: '2'}
-  - {type: 序, offset: 23424, content: 大明高僧傳序, id: KR6v0454_B_22e-mulu-100, level: '2'}
-  - {type: 序, offset: 23922, content: 吳釋傳序, id: KR6v0454_B_22e-mulu-101, level: '2'}
-  - {type: 序, offset: 24299, content: 續吳中故實記二補遺序, id: KR6v0454_B_22e-mulu-102, level: '2'}
-  - {type: 序, offset: 24645, content: 金井菴志序, id: KR6v0454_B_22e-mulu-103, level: '2'}
-  - {type: 序, offset: 24954, content: 悉曇經傳總序, id: KR6v0454_B_22e-mulu-104, level: '2'}
-  - {type: 其他, offset: 25406, content: 刻梵書釋談言小引, id: KR6v0454_B_22e-mulu-105, level: '2'}
-  - {type: 其他, offset: 26104, content: 燕山沙門仁淖僎集, id: KR6v0454_B_22e-mulu-106, level: '2'}
-  - {type: 其他, offset: 26300, content: 字母答客問, id: KR6v0454_B_22e-mulu-107, level: '2'}
-  - {type: 其他, offset: 26683, content: 學悉曇記, id: KR6v0454_B_22e-mulu-108, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6, content: 憩寂篇五, id: KR6v0454_B_22e-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6, content: 中峯, id: KR6v0454_B_22e-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 50, content: 中峯, id: KR6v0454_B_22e-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 135, content: 月夜叩中峯禪室, id: KR6v0454_B_22e-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 173, content: 中峯石󸓆, id: KR6v0454_B_22e-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 195, content: 訪了上人於中峯蘭若, id: KR6v0454_B_22e-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 244, content: 中峯寺, id: KR6v0454_B_22e-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 290, content: 留題拂水厓真公房, id: KR6v0454_B_22e-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 459, content: 晦日陪皇甫司勳遊拂水禪院, id: KR6v0454_B_22e-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 514, content: 陪邑尹沈侯遊拂水禪菴紀興, id: KR6v0454_B_22e-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 585, content: 頂山上方, id: KR6v0454_B_22e-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 654, content: 送安公歸頂山瑞石菴, id: KR6v0454_B_22e-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 705, content: 經頂山廢寺, id: KR6v0454_B_22e-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 732, content: 中夏獨遊頂山上方, id: KR6v0454_B_22e-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 783, content: 頂山上方, id: KR6v0454_B_22e-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 829, content: 宿白雀寺, id: KR6v0454_B_22e-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 893, content: 雨夜日宣正上人集寺居, id: KR6v0454_B_22e-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 943, content: 碧峯禪師葺雅宜行窩作, id: KR6v0454_B_22e-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 993, content: 養疴白雀寺, id: KR6v0454_B_22e-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1038, content: 與沈石田遊西巖禪寺, id: KR6v0454_B_22e-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1105, content: 福山大慈寺訪僧不遇, id: KR6v0454_B_22e-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1173, content: 大慈寺, id: KR6v0454_B_22e-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1235, content: 大慈寺, id: KR6v0454_B_22e-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1293, content: 同子明遊福山大慈寺, id: KR6v0454_B_22e-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1361, content: 遊鷙山寺用壁間韻, id: KR6v0454_B_22e-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1427, content: 鷲山寺訪僧, id: KR6v0454_B_22e-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1491, content: 遊智林寺, id: KR6v0454_B_22e-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1552, content: 勝法寺, id: KR6v0454_B_22e-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1583, content: 遊勝法寺兼簡深公, id: KR6v0454_B_22e-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1713, content: 勝法寺, id: KR6v0454_B_22e-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1775, content: 寶嚴寺, id: KR6v0454_B_22e-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1881, content: 無題, id: KR6v0454_B_22e-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1923, content: 無題, id: KR6v0454_B_22e-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1953, content: 寶巖灣昔從先君春谷翁同趙絃川採黃楝於此四十餘年矣茲同小川再過而其寺已為邑民所據覽今懷昔不覺有人琴之感遂紀諸短篇, id: KR6v0454_B_22e-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2050, content: 遊高道禪居, id: KR6v0454_B_22e-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2112, content: 明因茅堂, id: KR6v0454_B_22e-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2148, content: 家山春霽攜逸侶深入雲際諸剎尋討峯壑, id: KR6v0454_B_22e-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2208, content: 嘉定縣崑福講寺, id: KR6v0454_B_22e-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2278, content: 昆福寺, id: KR6v0454_B_22e-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2324, content: 西隱寺空翠亭, id: KR6v0454_B_22e-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2389, content: 壽樂亭, id: KR6v0454_B_22e-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2451, content: 直節軒, id: KR6v0454_B_22e-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2513, content: 嘉定西隱寺雙松, id: KR6v0454_B_22e-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2606, content: 登圓通寺閣, id: KR6v0454_B_22e-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2653, content: 護國寺, id: KR6v0454_B_22e-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2714, content: 南翔寺次韻, id: KR6v0454_B_22e-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2942, content: 南翔寺, id: KR6v0454_B_22e-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3102, content: 南翔寺, id: KR6v0454_B_22e-mulu-48, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3136, content: 南翔寺, id: KR6v0454_B_22e-mulu-49, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3198, content: 題南翔寺僧璝宗璞西房, id: KR6v0454_B_22e-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3250, content: 南翔寺, id: KR6v0454_B_22e-mulu-51, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3312, content: 槎浦南翔寺, id: KR6v0454_B_22e-mulu-52, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3359, content: 法界寺, id: KR6v0454_B_22e-mulu-53, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3421, content: 題報本寺, id: KR6v0454_B_22e-mulu-54, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3481, content: 淮雲寺, id: KR6v0454_B_22e-mulu-55, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3546, content: 淮雲精舍言懷, id: KR6v0454_B_22e-mulu-56, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3594, content: 淮雲雪霽, id: KR6v0454_B_22e-mulu-57, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3640, content: 淮雲毘盧閣, id: KR6v0454_B_22e-mulu-58, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3703, content: 初夏過淮雲寺, id: KR6v0454_B_22e-mulu-59, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3768, content: 淮雲雪霽, id: KR6v0454_B_22e-mulu-60, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3802, content: 七月望雨中同仲醇諸君子淮雲寺薦先次仲醇韻, id: KR6v0454_B_22e-mulu-61, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3983, content: 夏日侍家君看周市蓮花還宿古塘其明日齋於淮雲寺, id: KR6v0454_B_22e-mulu-62, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4045, content: 游西沙興教寺, id: KR6v0454_B_22e-mulu-63, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4110, content: 壽禪宮, id: KR6v0454_B_22e-mulu-64, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4171, content: 奉聖寺, id: KR6v0454_B_22e-mulu-65, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4287, content: 秋日潤兄自洞庭見訪分得橋字, id: KR6v0454_B_22e-mulu-66, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4343, content: 山居, id: KR6v0454_B_22e-mulu-67, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4465, content: 又山居五首, id: KR6v0454_B_22e-mulu-68, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4590, content: 又山居, id: KR6v0454_B_22e-mulu-69, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4760, content: 交蘆菴偈, id: KR6v0454_B_22e-mulu-70, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4804, content: 題王元美敬美小祇園藏經閣, id: KR6v0454_B_22e-mulu-71, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4875, content: 題小祇園藏經閣, id: KR6v0454_B_22e-mulu-72, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4941, content: 擬寒山詩, id: KR6v0454_B_22e-mulu-73, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5232, content: 高峯大師語錄序, id: KR6v0454_B_22e-mulu-74, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6515, content: 元高峯大師語錄序, id: KR6v0454_B_22e-mulu-75, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6860, content: 福源石厓珙禪師語錄序, id: KR6v0454_B_22e-mulu-76, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 7376, content: 師子林記跋, id: KR6v0454_B_22e-mulu-77, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7488, content: 徑山悅堂禪師四會語序, id: KR6v0454_B_22e-mulu-78, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8007, content: 徑山愚菴禪師四會語序, id: KR6v0454_B_22e-mulu-79, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8692, content: 萬峯和尚語錄序, id: KR6v0454_B_22e-mulu-80, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 9651, content: 徑山南石和尚語錄序, id: KR6v0454_B_22e-mulu-81, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 10360, content: 淨土善人咏序, id: KR6v0454_B_22e-mulu-82, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 11126, content: 重刊淨土善人咏序, id: KR6v0454_B_22e-mulu-83, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 12406, content: 跋日本僧汝霖文稿後, id: KR6v0454_B_22e-mulu-84, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12744, content: 書淨土會語後, id: KR6v0454_B_22e-mulu-85, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13029, content: 紫柏老人集序, id: KR6v0454_B_22e-mulu-86, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 13849, content: 紫柏大師集序, id: KR6v0454_B_22e-mulu-87, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 14594, content: 圜中語錄序, id: KR6v0454_B_22e-mulu-88, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 15655, content: 又, id: KR6v0454_B_22e-mulu-89, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16584, content: 無幻禪師語錄序, id: KR6v0454_B_22e-mulu-90, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 16869, content: 車溪大師語錄序, id: KR6v0454_B_22e-mulu-91, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 17669, content: 三峯北禪語錄序, id: KR6v0454_B_22e-mulu-92, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 19276, content: 聖恩問道錄自敘, id: KR6v0454_B_22e-mulu-93, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 19668, content: 書周孝侯先生八識規矩頌首, id: KR6v0454_B_22e-mulu-94, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 20093, content: 聖恩語錄序, id: KR6v0454_B_22e-mulu-95, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 20801, content: 付法法語, id: KR6v0454_B_22e-mulu-96, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 21015, content: 法因集序, id: KR6v0454_B_22e-mulu-97, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 21357, content: 頌古語錄序, id: KR6v0454_B_22e-mulu-98, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 22559, content: 三峯藏禪師松陵聖壽寺藏雲堂語錄後序, id: KR6v0454_B_22e-mulu-99, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 23424, content: 大明高僧傳序, id: KR6v0454_B_22e-mulu-100, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 23922, content: 吳釋傳序, id: KR6v0454_B_22e-mulu-101, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 24299, content: 續吳中故實記二補遺序, id: KR6v0454_B_22e-mulu-102, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 24645, content: 金井菴志序, id: KR6v0454_B_22e-mulu-103, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 24954, content: 悉曇經傳總序, id: KR6v0454_B_22e-mulu-104, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 25406, content: 刻梵書釋談言小引, id: KR6v0454_B_22e-mulu-105, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 26104, content: 燕山沙門仁淖僎集, id: KR6v0454_B_22e-mulu-106, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 26300, content: 字母答客問, id: KR6v0454_B_22e-mulu-107, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 26683, content: 學悉曇記, id: KR6v0454_B_22e-mulu-108, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 28211, content: 吳都法乗卷第二十二下之下終, id: KR6v0454_B_22e-juan-end, juan_n: 22e, jhead: 吳都法乗卷第二十二下之下終}
 metadata:
   title: 吳都法乘
@@ -125,4 +125,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B34/B34n0193.xml
     old_id: B34n0193
-hash: sha256:0a149e5a48680642f229d0fa0f0b022aff1ca9fb001b18fa16670023a3555445
+hash: sha256:295c0c5af5c27108732e4e074f3d1a1262b679fd29869a63ae2443a454a40f9d

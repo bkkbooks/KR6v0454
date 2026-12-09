@@ -8,14 +8,14 @@ body:
   hash: sha256:a37def48ed7f6c8e0e276311f398f21a0cb0d280e1d73d5aa4a52b0cf4ca4e7a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 吳都法乘卷第四, id: KR6v0454_B_004-juan-start, juan_n: '004', jhead: 吳都法乘卷第四}
-  - {type: 其他, offset: 6, content: 應現篇, id: KR6v0454_B_004-mulu-1, level: '1'}
-  - {type: 其他, offset: 61, content: 智積菩薩殿記, id: KR6v0454_B_004-mulu-2, level: '2'}
-  - {type: 其他, offset: 721, content: 智積菩薩, id: KR6v0454_B_004-mulu-3, level: '2'}
-  - {type: 其他, offset: 890, content: 鑒師, id: KR6v0454_B_004-mulu-4, level: '2'}
-  - {type: 其他, offset: 1054, content: 道鑒傳, id: KR6v0454_B_004-mulu-5, level: '2'}
-  - {type: 其他, offset: 2267, content: 寒山拾得傳, id: KR6v0454_B_004-mulu-6, level: '2'}
-  - {type: 其他, offset: 3220, content: 寒拾事與封干傳相出入仍節略封干傳文錄于後, id: KR6v0454_B_004-mulu-7, level: '2'}
-  - {type: 其他, offset: 3731, content: 千歲寶掌和尚, id: KR6v0454_B_004-mulu-8, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6, content: 應現篇, id: KR6v0454_B_004-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 61, content: 智積菩薩殿記, id: KR6v0454_B_004-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 721, content: 智積菩薩, id: KR6v0454_B_004-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 890, content: 鑒師, id: KR6v0454_B_004-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1054, content: 道鑒傳, id: KR6v0454_B_004-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2267, content: 寒山拾得傳, id: KR6v0454_B_004-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3220, content: 寒拾事與封干傳相出入仍節略封干傳文錄于後, id: KR6v0454_B_004-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3731, content: 千歲寶掌和尚, id: KR6v0454_B_004-mulu-8, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4308, content: 吳都法乘卷第四終, id: KR6v0454_B_004-juan-end, juan_n: '004', jhead: 吳都法乘卷第四終}
 metadata:
   title: 吳都法乘
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B34/B34n0193.xml
     old_id: B34n0193
-hash: sha256:9d7352aeec7c1e281cfdb5501d63eaabe0f371cf4f0149859c2548d1a062f984
+hash: sha256:c55c80cf8ce7fe6d99c64fa5a3b807be72ea081a85945ac74c2033dacfdfbe54

@@ -8,41 +8,41 @@ body:
   hash: sha256:b1da7d8f76f858169dd4c14be3909bc7507f04c5781ffc424817145d2d1ab8c1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 吳都法乘卷第二, id: KR6v0454_B_002-juan-start, juan_n: '002', jhead: 吳都法乘卷第二}
-  - {type: 其他, offset: 6, content: 顯聖篇, id: KR6v0454_B_002-mulu-1, level: '1'}
-  - {type: 其他, offset: 62, content: 列塔像神瑞迹有前序不具錄, id: KR6v0454_B_002-mulu-2, level: '2'}
-  - {type: 其他, offset: 125, content: 石像銘, id: KR6v0454_B_002-mulu-3, level: '2'}
-  - {type: 其他, offset: 1078, content: 西晉海浮維衛迦葉二石像, id: KR6v0454_B_002-mulu-4, level: '2'}
-  - {type: 其他, offset: 1531, content: 西晉吴郡石像浮江緣, id: KR6v0454_B_002-mulu-5, level: '2'}
-  - {type: 其他, offset: 1849, content: 見高僧傳及旌異記等, id: KR6v0454_B_002-mulu-6, level: '2'}
-  - {type: 其他, offset: 1941, content: 吴中禮石佛, id: KR6v0454_B_002-mulu-7, level: '2'}
-  - {type: 其他, offset: 2038, content: 開元寺禮二佛一首, id: KR6v0454_B_002-mulu-8, level: '2'}
-  - {type: 其他, offset: 2159, content: 開元寺禮石佛像, id: KR6v0454_B_002-mulu-9, level: '2'}
-  - {type: 其他, offset: 2239, content: 石佛賛, id: KR6v0454_B_002-mulu-10, level: '2'}
-  - {type: 其他, offset: 2411, content: 吴中泛海石佛賛, id: KR6v0454_B_002-mulu-11, level: '2'}
-  - {type: 其他, offset: 2853, content: 開元石佛讚, id: KR6v0454_B_002-mulu-12, level: '2'}
-  - {type: 序, offset: 2955, content: 開元寺佛鉢詩并序, id: KR6v0454_B_002-mulu-13, level: '2'}
-  - {type: 其他, offset: 3195, content: 奉和, id: KR6v0454_B_002-mulu-14, level: '2'}
-  - {type: 其他, offset: 3271, content: 辟支佛牙賛, id: KR6v0454_B_002-mulu-15, level: '2'}
-  - {type: 其他, offset: 3463, content: 佛牙舍利讚, id: KR6v0454_B_002-mulu-16, level: '2'}
-  - {type: 其他, offset: 3560, content: 佛牙, id: KR6v0454_B_002-mulu-17, level: '2'}
-  - {type: 其他, offset: 3786, content: 東晉吴興金像出水緣, id: KR6v0454_B_002-mulu-18, level: '2'}
-  - {type: 其他, offset: 4067, content: 盤溝大聖, id: KR6v0454_B_002-mulu-19, level: '2'}
-  - {type: 其他, offset: 4224, content: 瞻禮天宮寺善財云是唐塑長尺二寸, id: KR6v0454_B_002-mulu-20, level: '2'}
-  - {type: 其他, offset: 4341, content: 舍利感應記, id: KR6v0454_B_002-mulu-21, level: '2'}
-  - {type: 其他, offset: 6110, content: 應夢觀音畫相, id: KR6v0454_B_002-mulu-22, level: '2'}
-  - {type: 其他, offset: 6345, content: 石像大士記, id: KR6v0454_B_002-mulu-23, level: '2'}
-  - {type: 其他, offset: 7100, content: 大士贊, id: KR6v0454_B_002-mulu-24, level: '2'}
-  - {type: 其他, offset: 7835, content: 伏覩適公詩賛觀世音菩薩果應所懇具述於前拱不揆淺拙謹吟一章同賛聖德, id: KR6v0454_B_002-mulu-25, level: '2'}
-  - {type: 其他, offset: 8029, content: 叅禮寒山寺釋迦如來入山修道變窑聖相記, id: KR6v0454_B_002-mulu-26, level: '2'}
-  - {type: 其他, offset: 8631, content: 光福寺觀音記, id: KR6v0454_B_002-mulu-27, level: '2'}
-  - {type: 其他, offset: 8960, content: 夷堅乙志內一條, id: KR6v0454_B_002-mulu-28, level: '2'}
-  - {type: 其他, offset: 9193, content: 靈泉賛, id: KR6v0454_B_002-mulu-29, level: '2'}
-  - {type: 其他, offset: 9432, content: 夢石天王像, id: KR6v0454_B_002-mulu-30, level: '2'}
-  - {type: 其他, offset: 9542, content: 夷堅志內一條, id: KR6v0454_B_002-mulu-31, level: '2'}
-  - {type: 其他, offset: 9683, content: 魚化石觀音見周世昌崑山縣志雜記, id: KR6v0454_B_002-mulu-32, level: '2'}
-  - {type: 其他, offset: 9813, content: 吳釋傳內一條, id: KR6v0454_B_002-mulu-33, level: '2'}
-  - {type: 序, offset: 9898, content: 魚尾骨化佛賛并序, id: KR6v0454_B_002-mulu-34, level: '2'}
-  - {type: 其他, offset: 10434, content: 南翔寺, id: KR6v0454_B_002-mulu-35, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6, content: 顯聖篇, id: KR6v0454_B_002-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 62, content: 列塔像神瑞迹有前序不具錄, id: KR6v0454_B_002-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 125, content: 石像銘, id: KR6v0454_B_002-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1078, content: 西晉海浮維衛迦葉二石像, id: KR6v0454_B_002-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1531, content: 西晉吴郡石像浮江緣, id: KR6v0454_B_002-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1849, content: 見高僧傳及旌異記等, id: KR6v0454_B_002-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1941, content: 吴中禮石佛, id: KR6v0454_B_002-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2038, content: 開元寺禮二佛一首, id: KR6v0454_B_002-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2159, content: 開元寺禮石佛像, id: KR6v0454_B_002-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2239, content: 石佛賛, id: KR6v0454_B_002-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2411, content: 吴中泛海石佛賛, id: KR6v0454_B_002-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2853, content: 開元石佛讚, id: KR6v0454_B_002-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2955, content: 開元寺佛鉢詩并序, id: KR6v0454_B_002-mulu-13, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3195, content: 奉和, id: KR6v0454_B_002-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3271, content: 辟支佛牙賛, id: KR6v0454_B_002-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3463, content: 佛牙舍利讚, id: KR6v0454_B_002-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3560, content: 佛牙, id: KR6v0454_B_002-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3786, content: 東晉吴興金像出水緣, id: KR6v0454_B_002-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4067, content: 盤溝大聖, id: KR6v0454_B_002-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4224, content: 瞻禮天宮寺善財云是唐塑長尺二寸, id: KR6v0454_B_002-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4341, content: 舍利感應記, id: KR6v0454_B_002-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6110, content: 應夢觀音畫相, id: KR6v0454_B_002-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6345, content: 石像大士記, id: KR6v0454_B_002-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7100, content: 大士贊, id: KR6v0454_B_002-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7835, content: 伏覩適公詩賛觀世音菩薩果應所懇具述於前拱不揆淺拙謹吟一章同賛聖德, id: KR6v0454_B_002-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8029, content: 叅禮寒山寺釋迦如來入山修道變窑聖相記, id: KR6v0454_B_002-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8631, content: 光福寺觀音記, id: KR6v0454_B_002-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8960, content: 夷堅乙志內一條, id: KR6v0454_B_002-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9193, content: 靈泉賛, id: KR6v0454_B_002-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9432, content: 夢石天王像, id: KR6v0454_B_002-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9542, content: 夷堅志內一條, id: KR6v0454_B_002-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9683, content: 魚化石觀音見周世昌崑山縣志雜記, id: KR6v0454_B_002-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9813, content: 吳釋傳內一條, id: KR6v0454_B_002-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9898, content: 魚尾骨化佛賛并序, id: KR6v0454_B_002-mulu-34, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 10434, content: 南翔寺, id: KR6v0454_B_002-mulu-35, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10574, content: 吳都法乘卷第二終, id: KR6v0454_B_002-juan-end, juan_n: '002', jhead: 吳都法乘卷第二終}
 metadata:
   title: 吳都法乘
@@ -52,4 +52,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B34/B34n0193.xml
     old_id: B34n0193
-hash: sha256:0ddaced9c8b7bf816a73dbb5f8f1eaa7c2ac7f54da1fb6e835430425aadbd60c
+hash: sha256:d52a2747c16ffdf9883dc2e533faa89b5a18fc95268c2862362f103ce714c0df

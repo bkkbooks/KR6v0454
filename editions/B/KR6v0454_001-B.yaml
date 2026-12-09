@@ -8,10 +8,10 @@ body:
   hash: sha256:2a6dc3cd16eb414766701571d07bdeec5b5da75e323165b9efa1195ae0e02e58
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 吳都法乘卷第一, id: KR6v0454_B_001-juan-start, juan_n: '001', jhead: 吳都法乘卷第一}
-  - {type: 其他, offset: 6, content: 始興篇, id: KR6v0454_B_001-mulu-1, level: '1'}
-  - {type: 其他, offset: 62, content: 吳主敘佛道三宗, id: KR6v0454_B_001-mulu-2, level: '2'}
-  - {type: 其他, offset: 2142, content: 康僧會傳, id: KR6v0454_B_001-mulu-3, level: '2'}
-  - {type: 其他, offset: 3989, content: 後僧會傳感通一之第十二, id: KR6v0454_B_001-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6, content: 始興篇, id: KR6v0454_B_001-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 62, content: 吳主敘佛道三宗, id: KR6v0454_B_001-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2142, content: 康僧會傳, id: KR6v0454_B_001-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3989, content: 後僧會傳感通一之第十二, id: KR6v0454_B_001-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4607, content: 吳都法乘卷第一終, id: KR6v0454_B_001-juan-end, juan_n: '001', jhead: 吳都法乘卷第一終}
 metadata:
   title: 吳都法乘
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B34/B34n0193.xml
     old_id: B34n0193
-hash: sha256:5d40ef3cbac5ed622a7e11bb03a83fc2885afe07d08935fb5f2e4be2145d5943
+hash: sha256:13217d79b25a8b23e140fce97b96f41002991be23ff2d97c4fcb231b9bbed130
